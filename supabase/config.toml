@@ -1,0 +1,14 @@
+[db]
+# Connection string for connecting to the database
+host = "db.XXXXXXXXXXXX.supabase.co"
+port = 5432
+database = "postgres"
+username = "postgres"
+password = ""
+
+# The maximum number of DB connections to hold in the pool
+max_connections = 20
+
+# Number of workers to use for file migrations
+# Defaults to the number of CPU cores
+workers = 1
